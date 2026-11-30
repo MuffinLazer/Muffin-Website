@@ -23,6 +23,7 @@ body {
     border-width: .5rem;
 }    
 .blog {
+    padding-top: .5em;
     width: inherit;
     height: 22rem;
     scrollbar-arrow-color: #4460ad;
@@ -31,6 +32,16 @@ body {
     overflow: auto;
     border: #4460ad;
     border-style: dashed;
+}
+.blog button {
+    background-color: inherit;
+    border: #4460ad;
+    color: #C8823C;
+    border-style: dashed;
+    width: 32rem;
+    font-size: 1.2rem;
+    padding-top: 5px;
+    padding-bottom: 4px;
 }
 .inputdata img {
     width: 30em;
@@ -120,11 +131,6 @@ a {
 a:visited {
     color: #C8823C;
     text-decoration: none;
-}
-spacer {
-    display: flex;
-    padding-top: 10px;
-    padding-bottom: 30px;
 }
 .topbar {
     top: 0;
