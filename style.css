@@ -22,13 +22,20 @@ body {
     border-style:ridge;
     border-width: .5rem;
 }    
-.Inputdata img {
+.blog {
+    width: inherit;
+    height: 22rem;
+    scrollbar-arrow-color: #4460ad;
+    scrollbar-color: #C8823C;
+    font: inherit;
+    overflow: auto;
+    border: #4460ad;
+    border-style: dashed;
+}
+.inputdata img {
     width: 30em;
     height: 18rem;
 }
-b {
-    font-size: 1.2em;
-}    
 linktext {
     font-size: 1.1em;
     font-weight: bold;
@@ -52,10 +59,11 @@ linktext {
 .center {
     width: 36rem;
 }
-.Inputdata {
+.inputdata {
     border: #4460ad;
     border-style: dashed;
     width: 32rem;
+    height: 40.5rem;
 }
 .profile {
     width: 20rem;
