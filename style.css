@@ -33,7 +33,7 @@ body {
     border: #4460ad;
     border-style: dashed;
 }
-.blog button {
+button {
     background-color: inherit;
     border: #4460ad;
     color: #C8823C;
@@ -66,6 +66,21 @@ linktext {
     padding-right: 1rem;
     margin-left: 1rem;
     margin-right: 1rem;
+}
+.leftcontent {
+    width: 30rem;
+    border: #4460ad;
+    border-style: dashed;
+    padding-left: 20px;
+    padding-bottom: 15px;
+}
+.rightcontent {
+    width: 30rem;
+    border: #4460ad;
+    border-style: dashed;
+}
+.leftcontent button {
+    width: 28rem;
 }
 .center {
     width: 36rem;
