@@ -1,6 +1,6 @@
 @font-face {
     font-family: "MC";
-    src: url(Resources/font.ttf) format(truetype);
+    src: url(Resources/fonts/font.ttf) format(truetype);
     font-weight: normal;
     font-style: normal;
 }
@@ -78,6 +78,8 @@ linktext {
     width: 30rem;
     border: #4460ad;
     border-style: dashed;
+    padding-left: 20px;
+    padding-bottom: 15px;
 }
 .leftcontent button {
     width: 28rem;
@@ -112,6 +114,13 @@ h1 {
     color:#4460ad;
     font-family: inherit;
 }
+.return {
+    color:#4460ad;
+    font-family: inherit;    
+    display: block;
+    font-size: 1.7em;
+    margin-top: .5em;
+}
 h3 {
     color:#4460ad;
     font-family: inherit;
@@ -136,14 +145,14 @@ pre {
     width: 100%;
     padding-top: 1rem;
     margin-top: 2.35rem;
-    background-image: url("Resources/Bar.png");
+    background-image: url("Resources/images/Bar.png");
     background-repeat: repeat;
 }
 .bar2 {
     display: flex;
     width: 100%;
     padding-top: 1rem;
-    background-image: url("Resources/Bar.png");
+    background-image: url("Resources/images/Bar.png");
     background-repeat: repeat;
 }
 a {
