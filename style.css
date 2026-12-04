@@ -84,6 +84,9 @@ linktext {
 .leftcontent button {
     width: 28rem;
 }
+.rightcontent button {
+    width: 28rem;
+}
 .center {
     width: 36rem;
 }
@@ -118,7 +121,7 @@ h1 {
     color:#4460ad;
     font-family: inherit;    
     display: block;
-    font-size: 1.7em;
+    font-size: 2.1em;
     margin-top: .5em;
 }
 h3 {
